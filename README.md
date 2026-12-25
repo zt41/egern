@@ -14,4 +14,4 @@ Egern 配置，由 [zt41/surge.config](https://github.com/zt41/surge.config) 的
 - 2026-11-11 刚给直连规则加的快手域名（在 EmbyDirect 名单里）这里另以显式规则列出，导入即生效，不依赖名单更新。
 - `[General]` 中 DNS、跳过代理、Always Real IP、GeoIP 数据库、测速 URL、DNS 劫持均已对应转换。
 - 未转换：Surge 的 MITM 证书（Egern 的 CA 与 App 绑定，必须在 Egern 内重新生成并信任）、`udp-policy-not-supported-behaviour`、`all-hybrid` 等 Surge 专有项。
-- Surge 模块（AshNet-DNS、PCDN-Block）无需放进本仓库：Egern 支持直接添加 Surge 模块 URL。
+- Surge 模块（AshNet-DNS）无需放进本仓库：Egern 支持直接添加 Surge 模块 URL。
